@@ -1,0 +1,23 @@
+
+<div class="container mt-5 mb-5">
+    <a routerLink="" class="btn btn-outline-dark ">Back</a>
+    &nbsp;&nbsp;
+    <button routerLink="../addrecipe" type="button" class="btn btn-outline-primary">New Recipe</button>
+    <div class="row">
+
+        <div class="col-lg-4" *ngFor="let fd of recipeData ;index as i">
+            <div *ngIf="i<10">
+                <div class="foodbox mt-3 mb-3">
+                    <img src="{{fd.foodImg}}">
+                    <h1>{{fd.title}}</h1>                  
+                    
+                    <a  [routerLink]="['/menu',fd.id]"><button type="button" class="btn btn-outline-success">View</button></a>
+    
+                    
+                </div>
+            </div>
+            
+
+        </div>
+    </div>
+</div>

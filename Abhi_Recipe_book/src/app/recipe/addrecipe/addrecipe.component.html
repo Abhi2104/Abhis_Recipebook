@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <!-- Required meta tags-->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+    <meta name="description" content="Colorlib Templates">
+    <meta name="author" content="Colorlib">
+    <meta name="keywords" content="Colorlib Templates">
+
+    <!-- Title Page-->
+    <title>Add recipe</title>
+
+    <!-- Font special for pages-->
+    <link href="https://fonts.googleapis.com/css?family=Open+Sans:300,300i,400,400i,600,600i,700,700i,800,800i" rel="stylesheet">
+
+    <!-- Main CSS-->
+    
+</head>
+
+<body>
+    <div class="page-wrapper bg-dark p-t-100 p-b-50">
+        <div class="wrapper wrapper--w900">
+            <div class="card card-6">
+                <div class="card-heading">
+                    <h2 class="title">Add New Recipe</h2>
+                </div>
+                <div class="card-body">
+                    <form method="POST">
+                        <div class="form-row">
+                            <div class="name">Recipe Name:</div>
+                            <div class="value">
+                                <input #title class="input--style-6" type="text" name="recipe" placeholder="enter recipe name" >
+                            </div>
+                        </div>
+                        <div class="form-row">
+                            <div class="name">Ingridents</div>
+                            <div class="value">
+                                <div class="input-group">
+                                    <textarea class="input--style-6" #ingridents type="text" name="ingridents" placeholder="enter Ingridents"></textarea>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="form-row">
+                            <div class="name">Recipe:</div>
+                            <div class="value">
+                                <div class="input-group">
+                                    <textarea class="textarea--style-6" #recipe name="recipe" placeholder="Enter Recipe in Details"></textarea>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="form-row">
+                            <div class="name">Recipe Image URL</div>
+                            <div class="value">
+                                <div class="input-group js-input-file">
+                                  <input class="input--style-6" #foodImg type="text" name="foodImg" placeholder="enter image url">
+                                    
+                                   
+                                </div>
+                               
+                            </div>
+                        </div>
+                    </form>
+                </div>
+                <div class="card-footer">
+                   
+                    <button routerLink="../menu" type="submit" class="btn btn--radius-2 btn--blue-2" (click)="addRecipe(foodImg.value,title.value,ingridents.value,recipe.value)">Save</button>
+                    &nbsp;&nbsp;             
+                    <button routerLink="../menu" class="btn btn-outline-secondary btn-lg">Cancel</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    
+    
+
+
+    <!-- Main JS-->
+    <script src="js/global.js"></script>
+
+</body><!-- This templates was made by Colorlib (https://colorlib.com) -->
+
+</html>
+<!-- end document-->
