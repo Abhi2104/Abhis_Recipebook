@@ -7,7 +7,7 @@ import {HttpClient}  from '@angular/common/http';
 
 export class OrderDetailsService implements OnInit {
   
-  api="http://localhost:3000/recipeData";
+  api="https://project-data-three.vercel.app/recipeData";
   constructor(private http: HttpClient) { }
   ngOnInit(): void {
     console.log('ngOninit');
